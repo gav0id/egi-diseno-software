@@ -2,7 +2,7 @@
 
 **Evaluación Global Integradora (EGI) – Diseño de Software**  
 * **Carrera:** Tecnicatura Universitaria en Desarrollo de Software (ITU)
-* **Alumno:** Gabriel Martinez
+* **Alumno:** Gabriel Martinez y Alvaro Yamin
 * **Patrón de diseño aplicado:** Factory Method
 * **Lenguaje:** Java (OpenJDK 21.0.5 – Temurin)
 
@@ -16,8 +16,8 @@ Para evitar un acoplamiento fuerte entre el motor del juego y las clases concret
 
 ---
 ## Ejercitaciones de los 3 patrones de diseño
-**[Enlace al Repositorio de la Ejercitacion](https://github.com/gav0id/ejercicios-diseno-software)**
-
+**[Enlace al Repositorio de la Ejercitacion de Gabriel](https://github.com/gav0id/ejercicios-diseno-software)**
+**[Enlace al Repositorio de la Ejercitacion de Alvaro](https://github.com/lvxro/diseno-de-software-ejercitacion)**
 
 ## Estructura del proyecto
 

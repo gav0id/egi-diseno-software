@@ -16,8 +16,8 @@ Para evitar un acoplamiento fuerte entre el motor del juego y las clases concret
 
 ---
 ## Ejercitaciones de los 3 patrones de diseño
-**[Enlace al Repositorio de la Ejercitacion de Gabriel](https://github.com/gav0id/ejercicios-diseno-software)**  
-**[Enlace al Repositorio de la Ejercitacion de Alvaro](https://github.com/lvxro/diseno-de-software-ejercitacion)**
+**[Enlace al Repositorio de la Ejercitacion de Gabriel Martinez](https://github.com/gav0id/ejercicios-diseno-software)**  
+**[Enlace al Repositorio de la Ejercitacion de Alvaro Yamin](https://github.com/lvxro/diseno-de-software-ejercitacion)**
 
 ## Estructura del proyecto
 
